@@ -17,3 +17,18 @@ p {
     color: #333333;
     font-size: 18px;
 }
+
+nav {
+    margin-bottom: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #154360;
+    font-weight: bold;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: #2874A6;
+}
